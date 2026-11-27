@@ -15,3 +15,12 @@ Unless you explicitly state otherwise, any contribution intentionally
 submitted for inclusion in the work by you, as defined in the Apache-2.0
 license, shall be dual licensed under the terms of both the Apache License,
 Version 2.0 and the MIT license without any additional terms or conditions.
+
+## Diting fork provenance
+
+This repository is the extracted `crates/diting_btls_sys` history from
+`yinnho/diting`. It remains a minimal-divergence fork of upstream
+[`btls-sys` 0.5.6](https://github.com/0x676e67/btls): the Diting-specific
+Delta is the ML-DSA signature-algorithm patch and its build integration needed
+for the Chrome 156+ persona. BoringSSL itself is upstream third-party source;
+see `deps/boringssl/LICENSE` and the patch files under `patches/`.
